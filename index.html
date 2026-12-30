@@ -3,46 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammad Ahmed | Cyber Security & Digital Forensics</title>
-<meta name="description" content="Muhammad Ahmed, BSc Cyber Security and Digital Forensics student at Leeds Beckett University, seeking a placement.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none';">
+<title>Muhammad Ahmed | Cyber Security &amp; Digital Forensics</title>
+<meta name="description" content="Muhammad Ahmed — BSc (Hons) Cyber Security and Digital Forensics student at Leeds Beckett University. Python DFIR, SOC, and blockchain forensics tooling.">
+<meta property="og:title" content="Muhammad Ahmed | Cyber Security &amp; Digital Forensics">
+<meta property="og:description" content="BSc (Hons) Cyber Security and Digital Forensics student at Leeds Beckett University. Projects in digital forensics, SOC triage, and on-chain analysis.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmedmuhammad.me/">
 <style>
 :root{
-  --ink:#0c111b; --panel:#131a28; --line:#26324a;
-  --text:#e8ecf4; --muted:#9aa6bd; --amber:#f0b44c;
+  --ink:#0c111b;
+  --panel:#131a28;
+  --panel-hover:#172033;
+  --line:#243149;
+  --line-strong:#354769;
+  --text:#e8ecf4;
+  --muted:#9aa6bd;
+  --amber:#f0b44c;
+  --amber-soft:rgba(240,180,76,.12);
+  --green:#5eead4;
   --serif:Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,monospace;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--text);font:1rem/1.65 var(--sans)}
-a{color:var(--amber)}
-a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-.wrap{max-width:860px;margin:0 auto;padding:0 1.25rem}
-header.top{border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;padding-top:1rem;padding-bottom:1rem}
-.brand{font-family:var(--serif);font-size:1.05rem;color:var(--text);text-decoration:none}
-nav a{color:var(--muted);text-decoration:none;margin-left:1.1rem;font-size:.95rem}
+body{margin:0;background:var(--ink);color:var(--text);font:1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--amber);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#f7cb78}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:2px}
+.wrap{max-width:920px;margin:0 auto;padding:0 1.35rem}
+
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,17,27,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;padding-top:.95rem;padding-bottom:.95rem}
+.brand{font-family:var(--serif);font-size:1.08rem;color:var(--text);text-decoration:none;letter-spacing:.01em}
+.brand:hover{color:var(--amber)}
+nav{display:flex;flex-wrap:wrap;gap:1.15rem}
+nav a{color:var(--muted);text-decoration:none;font-size:.93rem;transition:color .15s ease}
 nav a:hover{color:var(--text)}
-.hero{padding:4.5rem 0 3.5rem}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.05;margin:0 0 1.25rem;letter-spacing:-.01em}
-.hero p{max-width:34rem;color:var(--muted);font-size:1.15rem;margin:0 0 .9rem}
-.status{display:inline-block;border-left:3px solid var(--amber);padding:.15rem 0 .15rem .8rem;color:var(--text);margin-top:.6rem}
-section{padding:2.6rem 0;border-top:1px solid var(--line)}
-h2{font-family:var(--serif);font-weight:400;font-size:1.7rem;margin:0 0 1.4rem}
+
+.hero{padding:4.4rem 0 3.4rem}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin:0 0 .9rem}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,7.5vw,4.35rem);line-height:1.06;margin:0 0 1.25rem;letter-spacing:-.015em}
+.hero p{max-width:39rem;color:var(--muted);font-size:1.1rem;margin:0 0 1rem}
+.status{display:inline-block;border-left:3px solid var(--amber);padding:.25rem 0 .25rem .9rem;color:var(--text);margin-top:.5rem;font-size:1rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.58rem 1.05rem;border-radius:6px;font-size:.92rem;font-weight:500;text-decoration:none;border:1px solid var(--line-strong);color:var(--text);background:var(--panel);transition:border-color .15s ease,background .15s ease,color .15s ease}
+.btn:hover{border-color:var(--amber);background:var(--panel-hover);color:var(--text)}
+.btn-primary{background:var(--amber);border-color:var(--amber);color:#0c111b;font-weight:600}
+.btn-primary:hover{background:#f5c267;border-color:#f5c267;color:#0c111b}
+
+section{padding:2.8rem 0;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+h2{font-family:var(--serif);font-weight:400;font-size:1.75rem;margin:0}
+.section-sub{color:var(--muted);font-size:.92rem;margin:0}
+
+.projects-grid{display:grid;grid-template-columns:1fr;gap:1.15rem}
+.project-card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1.35rem 1.45rem;transition:border-color .15s ease,background .15s ease}
+.project-card:hover{border-color:var(--line-strong);background:var(--panel-hover)}
+.project-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:.6rem;margin-bottom:.65rem}
+.project-title{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.project-card h3{margin:0;font-size:1.18rem;font-weight:600;color:var(--text)}
+.ver{font-family:var(--mono);font-size:.75rem;color:var(--amber);background:var(--amber-soft);border:1px solid rgba(240,180,76,.28);padding:.12rem .48rem;border-radius:999px}
+.project-links{display:flex;gap:.9rem;font-size:.88rem;font-family:var(--mono)}
+.project-card .lead{margin:0 0 .85rem;color:var(--muted);font-size:.97rem}
+.project-points{margin:0 0 1rem;padding-left:1.15rem;color:#c9d3e4;font-size:.93rem}
+.project-points li{margin-bottom:.32rem}
+.project-points code{font-family:var(--mono);font-size:.85em;color:#e8ecf4;background:rgba(255,255,255,.06);padding:.06rem .32rem;border-radius:3px}
+.tags{display:flex;flex-wrap:wrap;gap:.42rem}
+.tag{font-family:var(--mono);font-size:.75rem;color:var(--muted);border:1px solid var(--line);background:rgba(12,17,27,.55);padding:.18rem .52rem;border-radius:4px}
+
 .chain{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--line)}
-.chain li{position:relative;padding:0 0 1.5rem}
+.chain li{position:relative;padding:0 0 1.45rem}
 .chain li:last-child{padding-bottom:0}
 .chain li::before{content:"";position:absolute;left:-1.78rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--ink);border:2px solid var(--muted)}
 .chain li.now::before{border-color:var(--amber);background:var(--amber)}
 .chain strong{display:block;font-weight:600}
 .chain span{color:var(--muted);font-size:.95rem}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
-.skills div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem}
-.skills h3{margin:0 0 .4rem;font-size:1rem;font-weight:600}
-.skills p{margin:0;color:var(--muted);font-size:.95rem}
-.note{color:var(--muted);font-size:.9rem;margin-top:1rem}
-footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
-@media (max-width:520px){nav a{margin:0 .9rem 0 0}.hero{padding:3rem 0 2.5rem}}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.skills div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1.05rem 1.15rem}
+.skills h3{margin:0 0 .4rem;font-size:1rem;font-weight:600;color:var(--text)}
+.skills p{margin:0;color:var(--muted);font-size:.94rem}
+
+.onchain-box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1.25rem 1.4rem}
+.onchain-box p{margin:0;color:var(--muted);font-size:.98rem}
+.onchain-box p+p{margin-top:.75rem}
+
+.contact-links{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1rem}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75rem}
+
+@media (max-width:560px){
+  .hero{padding:3.1rem 0 2.4rem}
+  nav{gap:.85rem}
+  .project-card{padding:1.1rem 1.15rem}
+}
 </style>
 </head>
 <body>
@@ -50,6 +107,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);f
   <div class="wrap">
     <a class="brand" href="#top">Muhammad Ahmed</a>
     <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
       <a href="#background">Background</a>
       <a href="#skills">Skills</a>
       <a href="#onchain">On-chain</a>
@@ -61,52 +119,154 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);f
 <main id="top">
   <div class="wrap">
     <div class="hero">
+      <p class="eyebrow">Cyber Security &amp; Digital Forensics &middot; Leeds, UK</p>
       <h1>Muhammad Ahmed</h1>
-      <p>Second-year BSc Cyber Security and Digital Forensics student at Leeds Beckett University. I progressed from a Distinction in my Foundation Degree at University Centre Leeds.</p>
-      <p class="status">Seeking a placement or entry-level role in cyber security or digital forensics.</p>
+      <p>Second-year BSc (Hons) Cyber Security and Digital Forensics student at Leeds Beckett University. I progressed from a Distinction in my Foundation Degree at University Centre Leeds and build Python tooling for forensic triage, SOC detection, and on-chain tracing.</p>
+      <p class="status">Seeking a 2027 industrial placement or summer internship in cyber security, SOC, or digital forensics.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn" href="https://github.com/ItzAHMEDm" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/ahmed-muhammad-aa9b8930b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
     </div>
 
+    <section id="projects">
+      <div class="section-head">
+        <h2>Selected projects</h2>
+        <p class="section-sub">Zero-dependency Python CLIs &middot; pytest unit tests &middot; GitHub Actions CI</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-title">
+              <h3>ForensicTriage</h3>
+              <span class="ver">v2.0.0</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ItzAHMEDm/ForensicTriage" target="_blank" rel="noopener noreferrer">Repository &rarr;</a>
+              <a href="https://github.com/ItzAHMEDm/ForensicTriage/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release</a>
+            </div>
+          </div>
+          <p class="lead">Read-only digital forensics evidence triage CLI inspired by ISO 17025 chain-of-custody workflows.</p>
+          <ul class="project-points">
+            <li>Streams artefacts in 64 KB chunks to compute <code>SHA-256</code>, <code>SHA-1</code>, and <code>MD5</code> hashes alongside full UTC MAC timestamps without modifying source evidence.</li>
+            <li>Detects disguised file extensions across 7 binary formats, including validated Windows PE headers (<code>e_lfanew</code> &rarr; <code>PE\0\0</code>) to avoid plain-text false positives.</li>
+            <li>Extracts IPv4, URL, email, and suspicious command IOCs, seals <code>manifest.json</code> with a SHA-256 hash, and supports <code>--verify</code> tamper detection.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python 3.11+</span>
+            <span class="tag">DFIR</span>
+            <span class="tag">Chain of Custody</span>
+            <span class="tag">pytest + CI</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-title">
+              <h3>NetWatch-SOC</h3>
+              <span class="ver">v2.0.0</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ItzAHMEDm/NetWatch-SOC" target="_blank" rel="noopener noreferrer">Repository &rarr;</a>
+              <a href="https://github.com/ItzAHMEDm/NetWatch-SOC/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release</a>
+            </div>
+          </div>
+          <p class="lead">First-line SOC triage CLI correlating Linux SSH authentication logs and CSV network flows with MITRE ATT&amp;CK mapping.</p>
+          <ul class="project-points">
+            <li>Uses a sliding time window to detect SSH brute-force bursts (<code>T1110</code>) and escalates to <code>CRITICAL</code> when a login succeeds after repeated failures from the same IP (<code>T1110 &rarr; T1078</code>).</li>
+            <li>Flags port scans across distinct destination ports (<code>T1046</code>), high-risk/C2 ports including <code>23</code>, <code>3389</code>, and <code>4444</code> (<code>T1571</code>), and large outbound transfers (<code>T1048</code>).</li>
+            <li>Supports <code>--allowlist</code> false-positive suppression for trusted scanners or bastion hosts and emits structured JSON alerts.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python 3.11+</span>
+            <span class="tag">SOC Triage</span>
+            <span class="tag">MITRE ATT&amp;CK</span>
+            <span class="tag">pytest + CI</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-title">
+              <h3>ChainTrace</h3>
+              <span class="ver">v2.0.0</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ItzAHMEDm/ChainTrace" target="_blank" rel="noopener noreferrer">Repository &rarr;</a>
+              <a href="https://github.com/ItzAHMEDm/ChainTrace/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release</a>
+            </div>
+          </div>
+          <p class="lead">EVM/Ethereum on-chain fund-flow forensics CLI for counterparty tracing and rapid peel-chain detection.</p>
+          <ul class="project-points">
+            <li>Analyses offline Etherscan JSON exports or live Etherscan v2 data (<code>txlist</code> for ETH and <code>--erc20</code> <code>tokentx</code> for tokens such as USDT/USDC) using exact Python <code>Decimal</code> arithmetic.</li>
+            <li>Filters self-transfers, aggregates top inflows/outflows, and detects deduplicated rapid pass-through hops forwarding <code>&ge; 85%</code> within 15 minutes.</li>
+            <li>Generates JSON and HTML investigation reports with an embedded Mermaid <code>flowchart LR</code> transaction graph.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python 3.11+</span>
+            <span class="tag">Blockchain Forensics</span>
+            <span class="tag">ERC-20 / EVM</span>
+            <span class="tag">pytest + CI</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section id="background">
-      <h2>Education and certifications</h2>
+      <div class="section-head">
+        <h2>Education and certifications</h2>
+      </div>
       <ol class="chain">
-        <li><strong>Foundation Degree, University Centre Leeds</strong><span>Completed with a Distinction</span></li>
-        <li><strong>Cisco Networking Academy: Cyber Threat Management</strong><span>November 2025</span></li>
+        <li class="now"><strong>BSc (Hons) Cyber Security and Digital Forensics, Leeds Beckett University</strong><span>In progress, Year 2 &middot; Available for a 12-month placement from June 2027</span></li>
         <li><strong>Cisco Networking Academy: Endpoint Security</strong><span>March 2026</span></li>
-        <li class="now"><strong>BSc (Hons) Cyber Security and Digital Forensics, Leeds Beckett University</strong><span>In progress, Year 2</span></li>
+        <li><strong>Cisco Networking Academy: Cyber Threat Management</strong><span>November 2025</span></li>
+        <li><strong>FdSc Cyber Security, University Centre Leeds</strong><span>Completed with Distinction (2024&ndash;2026)</span></li>
       </ol>
     </section>
 
     <section id="skills">
-      <h2>Skills and tools</h2>
+      <div class="section-head">
+        <h2>Skills and tools</h2>
+      </div>
       <div class="skills">
-        <div><h3>Digital forensics</h3><p>EnCase, FTK Imager, Autopsy, OS Forensics, Redline, evidence handling and chain of custody</p></div>
-        <div><h3>Security and ethical hacking</h3><p>Kali Linux, Nmap, Metasploit, Wireshark, used in isolated lab environments only</p></div>
-        <div><h3>Network security</h3><p>Cisco Packet Tracer, Cisco IOS, ASA firewalls, ACLs, AAA/RADIUS, IPsec and SSL VPNs</p></div>
-        <div><h3>Databases</h3><p>SQL, PL/SQL, Oracle APEX, MS Access, ER modelling</p></div>
-        <div><h3>Development</h3><p>Java, JavaScript, HTML5, CSS3, Bash, Visual Studio Code</p></div>
-        <div><h3>Systems and planning</h3><p>Linux, VirtualBox, KeePassXC, Jira (Agile/Kanban), Visio</p></div>
+        <div><h3>Digital forensics</h3><p>EnCase, FTK Imager, Autopsy, Volatility, OS Forensics, Redline, evidence handling, and ISO 17025 chain-of-custody workflows</p></div>
+        <div><h3>Network security</h3><p>Cisco IOS, ASA firewalls, VLANs, ACLs, AAA/RADIUS, IPsec and SSL VPNs, Wireshark, Nmap, Cisco Packet Tracer</p></div>
+        <div><h3>SOC and lab testing</h3><p>MITRE ATT&amp;CK mapping, log triage, Kali Linux, Metasploit, and Hacktivity in isolated lab environments only</p></div>
+        <div><h3>Development and automation</h3><p>Python (CLI tools, pytest), Bash, SQL, PL/SQL, Oracle APEX, Java, JavaScript, HTML5, CSS3, GitHub Actions CI</p></div>
+        <div><h3>Blockchain forensics</h3><p>On-chain fund-flow analysis, peel-chain tracing, Arkham, and Etherscan</p></div>
+        <div><h3>Systems and delivery</h3><p>Linux administration, Windows, Hyper-V, VirtualBox, KeePassXC, Jira (Agile/Kanban)</p></div>
       </div>
     </section>
 
     <section id="onchain">
-      <h2>Blockchain and on-chain analysis</h2>
-      <p>I trace fund flows and wallet activity on-chain using Arkham and block explorers such as Etherscan, and I’m keen to build this into blockchain forensics alongside my degree.</p>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <p>My practice projects and lab write-ups are being added to <a href="https://github.com/ItzAHMEDm">my GitHub profile</a>.</p>
+      <div class="section-head">
+        <h2>Blockchain and on-chain analysis</h2>
+      </div>
+      <div class="onchain-box">
+        <p>Alongside disk and network forensics, I trace EVM wallet activity and fund flows using Arkham, Etherscan, and my own <a href="https://github.com/ItzAHMEDm/ChainTrace" target="_blank" rel="noopener noreferrer">ChainTrace</a> CLI.</p>
+        <p>I am particularly interested in how traditional digital forensics methodologies translate to financial-crime and crypto-asset investigations.</p>
+      </div>
     </section>
 
     <section id="contact">
-      <h2>Contact</h2>
-      <p><a href="https://www.linkedin.com/in/ahmed-muhammad-aa9b8930b/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/ItzAHMEDm">GitHub</a></p>
+      <div class="section-head">
+        <h2>Contact</h2>
+      </div>
+      <p class="section-sub">For 2027 placement opportunities, technical questions, or collaboration, reach me via LinkedIn or GitHub.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/ahmed-muhammad-aa9b8930b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/ItzAHMEDm" target="_blank" rel="noopener noreferrer">GitHub (@ItzAHMEDm)</a>
+      </div>
     </section>
   </div>
 </main>
 
 <footer>
-  <div class="wrap">All security testing is done in isolated lab environments on systems I own or am authorised to test.</div>
+  <div class="wrap">
+    <span>All security testing and forensic labs are performed strictly on synthetic datasets or isolated systems I own or am authorised to test.</span>
+    <span>&copy; Muhammad Ahmed</span>
+  </div>
 </footer>
 </body>
 </html>
